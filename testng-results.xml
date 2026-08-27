@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[pass -> user registered successfully..]]>
+    </line>
+    <line>
+      <![CDATA[pass -> user logged in successfully..]]>
+    </line>
+    <line>
+      <![CDATA[pass -> order placed  successfully..]]>
+    </line>
+    <line>
+      <![CDATA[pass -> user logged out  successfully..]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-08-20T15:39:02 IST" name="Default suite" finished-at="2026-08-20T15:39:03 IST" duration-ms="112">
+    <groups>
+    </groups>
+    <test started-at="2026-08-20T15:39:02 IST" name="Default test" finished-at="2026-08-20T15:39:03 IST" duration-ms="112">
+      <class name="testng.priority_attribute">
+        <test-method signature="register()[pri:1, instance:testng.priority_attribute@3023df74]" started-at="2026-08-20T15:39:03 IST" name="register" finished-at="2026-08-20T15:39:03 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[pass -> user registered successfully..]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method signature="logintest()[pri:2, instance:testng.priority_attribute@3023df74]" started-at="2026-08-20T15:39:03 IST" name="logintest" finished-at="2026-08-20T15:39:03 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[pass -> user logged in successfully..]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+        <test-method signature="shoppingtest()[pri:3, instance:testng.priority_attribute@3023df74]" started-at="2026-08-20T15:39:03 IST" name="shoppingtest" finished-at="2026-08-20T15:39:03 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[pass -> order placed  successfully..]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- shoppingtest -->
+        <test-method signature="logouttest()[pri:4, instance:testng.priority_attribute@3023df74]" started-at="2026-08-20T15:39:03 IST" name="logouttest" finished-at="2026-08-20T15:39:03 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[pass -> user logged out  successfully..]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logouttest -->
+      </class> <!-- testng.priority_attribute -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
